@@ -3,249 +3,303 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>M. Haris Shakeel — Salesforce &amp; MarTech Engineer</title>
-  <meta name="description" content="Portfolio of M. Haris Shakeel — Biztech Engineer, Salesforce solution architect, and marketing automation specialist." />
-  <meta name="theme-color" content="#233342" />
+  <title>Haris Shakeel — Salesforce Developer &amp; Solution Architect</title>
+  <meta name="description" content="Haris Shakeel connects Salesforce to the systems a business runs on: ERPs, websites, stores and marketing tools. 30+ projects for 10+ clients in the US and Europe." />
+  <meta name="theme-color" content="#0b0c10" />
+  <meta property="og:title" content="Haris Shakeel — Salesforce Developer &amp; Solution Architect" />
+  <meta property="og:description" content="I connect Salesforce to the systems a business runs on. 30+ projects for 10+ clients." />
+  <meta property="og:image" content="haris-headshot.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+  <div class="grain" aria-hidden="true"></div>
 
-  <canvas id="webgl"></canvas>
-  <div class="noise"></div>
-  <div class="cursor-dot" aria-hidden="true"></div>
-  <div class="cursor-ring" aria-hidden="true"></div>
-
-  <header class="nav">
-    <a href="#top" class="nav__logo">HS<span class="accent">.</span></a>
-    <nav class="nav__links">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact" class="nav__cta">Contact</a>
-    </nav>
+  <header class="top">
+    <div class="wrap top__inner">
+      <a class="brand" href="#main"><span class="brand__mark">H</span>Haris Shakeel</a>
+      <nav class="menu" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#experience">Experience</a>
+        <a class="menu__cta magnetic" href="#contact">Let's talk</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
+  <main id="main">
 
-    <!-- ============ HERO ============ -->
-    <section class="hero" id="hero">
-      <div class="hero__inner">
-        <p class="hero__kicker mono">// Salesforce · MarTech · Automation</p>
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-label="Introduction">
+      <canvas class="hero__net" aria-hidden="true"></canvas>
+      <div class="wrap hero__inner">
+        <p class="hero__status"><span class="pulse"></span>Building at Modeverse Pro · Lahore → US &amp; Europe</p>
         <h1 class="hero__title">
-          <span class="line"><span>M. Haris</span></span>
-          <span class="line"><span>Shakeel<span class="accent">.</span></span></span>
+          <span class="line"><span class="word">I</span> <span class="word">connect</span></span>
+          <span class="line"><span class="word accent">Salesforce</span></span>
+          <span class="line"><span class="word">to</span> <span class="word">everything</span></span>
+          <span class="line"><span class="word">your</span> <span class="word">business</span> <span class="word">runs</span> <span class="word">on.</span></span>
         </h1>
-        <p class="hero__sub">
-          Biztech Engineer &amp; Salesforce Solution Architect — I design and build
-          CRM ecosystems, custom Apex logic, and marketing automation that
-          moves businesses forward.
+        <p class="hero__lead">
+          I'm Haris — Salesforce developer and solution architect. ERPs, online stores, websites and
+          marketing tools, wired into one CRM that sales and service teams rely on every day.
         </p>
         <div class="hero__actions">
-          <a href="#projects" class="btn btn--solid">View Projects</a>
-          <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+          <a class="button magnetic" href="#work"><span>See the work</span></a>
+          <a class="button button--ghost magnetic" href="MY_Resume.pdf" download><span>Résumé (PDF)</span></a>
         </div>
       </div>
-      <div class="hero__scroll mono">scroll<span class="hero__scroll-line"></span></div>
+      <a class="hero__scroll" href="#numbers" aria-label="Scroll to numbers"><span></span></a>
     </section>
 
-    <!-- ============ MARQUEE ============ -->
+    <!-- ================= MARQUEE ================= -->
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track">
-        <span class="marquee__seq">Salesforce&nbsp;<i>·</i>&nbsp;Apex&nbsp;<i>·</i>&nbsp;Automation&nbsp;<i>·</i>&nbsp;Litify&nbsp;<i>·</i>&nbsp;Pardot&nbsp;<i>·</i>&nbsp;Experience&nbsp;Cloud&nbsp;<i>·</i>&nbsp;Analytics&nbsp;<i>·</i>&nbsp;</span>
-        <span class="marquee__seq">Salesforce&nbsp;<i>·</i>&nbsp;Apex&nbsp;<i>·</i>&nbsp;Automation&nbsp;<i>·</i>&nbsp;Litify&nbsp;<i>·</i>&nbsp;Pardot&nbsp;<i>·</i>&nbsp;Experience&nbsp;Cloud&nbsp;<i>·</i>&nbsp;Analytics&nbsp;<i>·</i>&nbsp;</span>
+        <span>Apex</span><i>✦</i><span class="o">LWC</span><i>✦</i><span>Flow</span><i>✦</i><span class="o">B2B Commerce</span><i>✦</i><span>Platform Events</span><i>✦</i><span class="o">REST &amp; OAuth</span><i>✦</i><span>Epicor ERP</span><i>✦</i><span class="o">Service Cloud</span><i>✦</i><span>Pardot</span><i>✦</i><span class="o">Litify</span><i>✦</i>
+        <span>Apex</span><i>✦</i><span class="o">LWC</span><i>✦</i><span>Flow</span><i>✦</i><span class="o">B2B Commerce</span><i>✦</i><span>Platform Events</span><i>✦</i><span class="o">REST &amp; OAuth</span><i>✦</i><span>Epicor ERP</span><i>✦</i><span class="o">Service Cloud</span><i>✦</i><span>Pardot</span><i>✦</i><span class="o">Litify</span><i>✦</i>
       </div>
     </div>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="section about" id="about">
-      <span class="section__watermark" aria-hidden="true">01</span>
-      <div class="section__head">
-        <h2 class="section__title">About<span class="accent">.</span></h2>
+    <!-- ================= NUMBERS ================= -->
+    <section class="numbers wrap" id="numbers" aria-label="In numbers">
+      <div class="num" data-reveal>
+        <p class="num__value"><span data-count="5">5</span>+</p>
+        <p class="num__label">years in CRM &amp; marketing tech</p>
+        <span class="num__bar"><span style="--w:50%"></span></span>
       </div>
-      <div class="about__grid">
-        <div class="about__photo">
-          <img src="haris-headshot.jpg" alt="M. Haris Shakeel" />
-          <div class="about__photo-frame"></div>
+      <div class="num" data-reveal>
+        <p class="num__value"><span data-count="30">30</span>+</p>
+        <p class="num__label">projects delivered</p>
+        <span class="num__bar"><span style="--w:100%"></span></span>
+      </div>
+      <div class="num" data-reveal>
+        <p class="num__value"><span data-count="10">10</span>+</p>
+        <p class="num__label">clients in 4 countries</p>
+        <span class="num__bar"><span style="--w:70%"></span></span>
+      </div>
+      <div class="num" data-reveal>
+        <p class="num__value"><span data-count="6">6</span></p>
+        <p class="num__label">systems wired into Salesforce</p>
+        <span class="num__bar"><span style="--w:60%"></span></span>
+      </div>
+    </section>
+
+    <!-- ================= CASE STUDIES (horizontal) ================= -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work__pin">
+        <div class="wrap work__head">
+          <h2 class="big-title" id="work-title">Selected <em>work</em></h2>
+          <p class="work__hint">Real problems, real numbers. <span class="hint-desktop">Keep scrolling →</span></p>
         </div>
-        <div class="about__text">
-          <p data-reveal>
-            I'm a Salesforce and marketing-technology engineer based in Lahore,
-            Pakistan, currently a <strong>Biztech Engineer at Modeverse</strong>. I manage
-            multiple client Salesforce environments across Service Cloud, Sales
-            Cloud, and Litify — acting as solution architect, leading discovery,
-            and shipping the builds myself.
-          </p>
-          <p data-reveal>
-            Over four years I've gone from SEO and content at Lucrative.ai, to
-            marketing automation at Mountainise, to leading a technical team and
-            owning client accounts end to end. I build custom business logic in
-            <strong>Apex</strong>, dynamic forms with <strong>Visualforce and Screen Flows</strong>, and
-            integrations that stitch together Salesforce, Pardot, Zoom,
-            GoHighLevel, and more.
-          </p>
-          <ul class="about__stats" data-reveal>
-            <li><span class="stat__num" data-count="4">0</span><span class="stat__label">years experience</span></li>
-            <li><span class="stat__num" data-count="9">0</span><span class="stat__label">major projects</span></li>
-            <li><span class="stat__num" data-count="6">0</span><span class="stat__label">client accounts led</span></li>
-          </ul>
+        <div class="work__track">
+
+          <article class="case">
+            <div class="case__viz" aria-hidden="true">
+              <svg viewBox="0 0 400 180">
+                <g class="flow">
+                  <path class="flow__line" d="M70 90 H330" />
+                  <circle class="flow__packet" r="6"><animateMotion dur="2.4s" repeatCount="indefinite" path="M70 90 H330" /></circle>
+                  <circle class="flow__packet flow__packet--b" r="6"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M70 90 H330" /></circle>
+                </g>
+                <g class="node"><rect x="10" y="60" width="120" height="60" rx="14" /><text x="70" y="96">Epicor ERP</text></g>
+                <g class="node node--hot"><rect x="270" y="60" width="120" height="60" rx="14" /><text x="330" y="96">B2B Store</text></g>
+              </svg>
+            </div>
+            <p class="case__tag">B2B Commerce · Apex REST · 2026</p>
+            <h3>Product images flow from the ERP into the store, by themselves.</h3>
+            <p>The ERP pings an Apex REST endpoint when a picture changes. Salesforce pulls it, updates product media and CMS, and refreshes search. No polling, no copying files by hand.</p>
+            <dl class="case__stats"><div><dt>37</dt><dd>automated tests</dd></div><div><dt>0</dt><dd>polling jobs</dd></div></dl>
+          </article>
+
+          <article class="case case--accent">
+            <div class="case__viz" aria-hidden="true">
+              <svg viewBox="0 0 400 180">
+                <g class="bars">
+                  <rect class="bar bar--bad" x="40" y="30" width="60" height="120" rx="8" />
+                  <rect class="bar bar--good" x="300" y="146" width="60" height="4" rx="2" />
+                </g>
+                <path class="arrow" d="M130 90 H270" />
+                <path class="arrow-head" d="M260 80 L272 90 L260 100" />
+                <text class="viz-label" x="70" y="172">before</text>
+                <text class="viz-label" x="330" y="172">after</text>
+              </svg>
+            </div>
+            <p class="case__tag">Sales Cloud · Platform Events · 2026</p>
+            <h3>A production email campaign that stopped failing.</h3>
+            <p>Parallel batches were locking the same accounts and dropping emails. I moved sending to a platform event processed one at a time, then cleared out piled-up follow-up tasks.</p>
+            <dl class="case__stats"><div><dt>300</dt><dd>failed sends in one run → clean runs</dd></div><div><dt>2,750</dt><dd>duplicate tasks removed</dd></div></dl>
+          </article>
+
+          <article class="case">
+            <div class="case__viz" aria-hidden="true">
+              <svg viewBox="0 0 400 180">
+                <g class="form">
+                  <rect x="20" y="30" width="140" height="120" rx="14" />
+                  <rect class="form__field" x="38" y="52" width="104" height="12" rx="6" />
+                  <rect class="form__field" x="38" y="76" width="80" height="12" rx="6" />
+                  <rect class="form__field" x="38" y="100" width="92" height="12" rx="6" />
+                  <rect class="form__btn" x="38" y="122" width="56" height="16" rx="8" />
+                </g>
+                <path class="flow__line" d="M170 90 C 220 90, 220 90, 260 90" />
+                <circle class="flow__packet" r="6"><animateMotion dur="1.8s" repeatCount="indefinite" path="M170 90 C 220 90, 220 90, 260 90" /></circle>
+                <g class="node node--hot"><rect x="265" y="60" width="120" height="60" rx="14" /><text x="325" y="96">New Lead</text></g>
+              </svg>
+            </div>
+            <p class="case__tag">Web-to-Lead · Flow · WordPress · 2026</p>
+            <h3>A Dutch car-service quote form that lands in Salesforce.</h3>
+            <p>Every request now becomes a Lead with vehicle, service and price, routed to sales. Customers get a Dutch acknowledgement; spam gets stopped at the door.</p>
+            <dl class="case__stats"><div><dt>26</dt><dd>fields per lead</dd></div><div><dt>Live</dt><dd>since Oct 2026</dd></div></dl>
+          </article>
+
+          <article class="case">
+            <div class="case__viz" aria-hidden="true">
+              <svg viewBox="0 0 400 180">
+                <g class="grid">
+                  <rect x="30" y="25" width="70" height="40" rx="8" /><rect x="110" y="25" width="70" height="40" rx="8" class="hot" /><rect x="190" y="25" width="70" height="40" rx="8" /><rect x="270" y="25" width="100" height="40" rx="8" />
+                  <rect x="30" y="75" width="110" height="40" rx="8" class="hot" /><rect x="150" y="75" width="70" height="40" rx="8" /><rect x="230" y="75" width="140" height="40" rx="8" class="hot" />
+                  <rect x="30" y="125" width="70" height="30" rx="8" /><rect x="110" y="125" width="150" height="30" rx="8" /><rect x="270" y="125" width="100" height="30" rx="8" class="hot" />
+                </g>
+                <rect class="scan" x="20" y="18" width="4" height="144" rx="2" />
+              </svg>
+            </div>
+            <p class="case__tag">Architecture · SF CLI · Python · 2026</p>
+            <h3>A full X-ray of a production org, and a blueprint to replace it.</h3>
+            <p>Data model, automation, security and field usage, collected by read-only scripts anyone can re-run, then turned into the requirements for a custom CRM.</p>
+            <dl class="case__stats"><div><dt>7,534</dt><dd>components analysed</dd></div><div><dt>1</dt><dd>requirements spec</dd></div></dl>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <!-- ============ EXPERIENCE ============ -->
-    <section class="section section--panel" id="experience">
-      <span class="section__watermark" aria-hidden="true">02</span>
-      <div class="section__head">
-        <h2 class="section__title">Experience<span class="accent">.</span></h2>
-      </div>
-      <div class="timeline">
-        <article class="timeline__item" data-reveal>
-          <div class="timeline__meta mono">Jan 2026 — Present</div>
-          <div class="timeline__body">
-            <h3>Biztech Engineer <span class="accent">@ Modeverse</span></h3>
-            <p>
-              Solution architect for client Salesforce orgs spanning Service Cloud,
-              Sales Cloud, and Litify, plus GoHighLevel. Lead a two-person team and
-              serve as key technical contact for BTU, Amtech, APCG, and Entrpix —
-              running discovery, designing solutions, and building them in Apex,
-              Visualforce, Screen Flows, and Experience Cloud.
-            </p>
-            <div class="tags mono"><span>Apex</span><span>Litify</span><span>Service Cloud</span><span>Experience Cloud</span><span>GHL</span></div>
+    <!-- ================= PROCESS (pinned pipeline) ================= -->
+    <section class="process" id="process" aria-labelledby="process-title">
+      <div class="process__pin">
+        <div class="wrap">
+          <h2 class="big-title" id="process-title">How a change <em>ships</em></h2>
+          <p class="process__sub">Clients hand me their production orgs. This is why they sleep well.</p>
+          <div class="pipe" aria-hidden="true">
+            <div class="pipe__rail"><span class="pipe__fill"></span><span class="pipe__packet"></span></div>
+            <ol class="pipe__stops">
+              <li><span class="stop__dot"></span>Build</li>
+              <li><span class="stop__dot"></span>UAT</li>
+              <li><span class="stop__dot"></span>Sign-off</li>
+              <li><span class="stop__dot"></span>Production</li>
+            </ol>
           </div>
-        </article>
-        <article class="timeline__item" data-reveal>
-          <div class="timeline__meta mono">Feb 2022 — Dec 2025</div>
-          <div class="timeline__body">
-            <h3>Marketing Automation Specialist <span class="accent">@ Mountainise, Inc.</span></h3>
-            <p>
-              Built recipes, datasets, and dashboards in Salesforce Analytics Studio;
-              designed and executed HTML email campaigns; created automation rules and
-              flows; and mapped customer journeys with Engagement Studio. Managed
-              campaign statuses, leads, and Zoom webinars.
-            </p>
-            <div class="tags mono"><span>Pardot</span><span>Analytics Studio</span><span>Flows</span><span>Email HTML</span></div>
-          </div>
-        </article>
-        <article class="timeline__item" data-reveal>
-          <div class="timeline__meta mono">Mar 2021 — Feb 2022</div>
-          <div class="timeline__body">
-            <h3>Marketing Executive <span class="accent">@ Lucrative.ai</span></h3>
-            <p>
-              Ran backlink and guest-posting strategies across five brands, wrote
-              SEO-friendly content that lifted rankings and organic traffic, and built
-              the Resourcing360 website from scratch — content, blog, and on/off-page SEO.
-            </p>
-            <div class="tags mono"><span>SEO</span><span>Content</span><span>Web</span></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section class="section" id="projects">
-      <span class="section__watermark" aria-hidden="true">03</span>
-      <div class="section__head">
-        <h2 class="section__title">Selected Projects<span class="accent">.</span></h2>
-        <span class="section__hint mono">// scroll to explore</span>
-      </div>
-      <div class="projects-wrap">
-        <div class="projects">
-          <article class="card" data-reveal>
-            <span class="card__index">01</span>
-            <h3>Custom FSA Engine</h3>
-            <p>End-to-end FSA engine on Service Cloud: custom object with record-type events, dynamic Visualforce intake forms, canvas-to-PDF rendering, an Apex controller that auto-attaches generated PDFs, a signature pad, and a technician approval flow.</p>
-            <div class="tags mono"><span>Apex</span><span>Visualforce</span><span>Service Cloud</span></div>
-          </article>
-          <article class="card" data-reveal>
-            <span class="card__index">02</span>
-            <h3>Litify Med Management</h3>
-            <p>Custom Med Management solution built on Litify to track and manage personal-injury cases through multiple lifecycle stages.</p>
-            <div class="tags mono"><span>Litify</span><span>Salesforce</span></div>
-          </article>
-          <article class="card" data-reveal>
-            <span class="card__index">03</span>
-            <h3>PI Case Status Routing</h3>
-            <p>Complex case status–routing flow spanning Matter, Resolution, Expert, and Med Management objects — automating stage transitions and status tracking across the whole PI lifecycle.</p>
-            <div class="tags mono"><span>Flow</span><span>Litify</span></div>
-          </article>
-          <article class="card" data-reveal>
-            <span class="card__index">04</span>
-            <h3>Pardot · Zoom · Salesforce</h3>
-            <p>Integrated Pardot with Zoom Webinar and Salesforce campaigns, with automation rules syncing participant statuses from Pardot lists into the right campaign for accurate tracking.</p>
-            <div class="tags mono"><span>Pardot</span><span>Zoom</span><span>Automation</span></div>
-          </article>
-          <article class="card" data-reveal>
-            <span class="card__index">05</span>
-            <h3>Analytics Studio Recipes</h3>
-            <p>Recipes transforming VPs' call data for Analytics dashboards — including solving client time-zone alignment against the Analytics Studio time zone inside the recipe itself.</p>
-            <div class="tags mono"><span>Analytics Studio</span><span>Data</span></div>
-          </article>
-          <article class="card" data-reveal>
-            <span class="card__index">06</span>
-            <h3>GHL → Salesforce Pipeline</h3>
-            <p>GoHighLevel integrated with Salesforce via Zapier, flowing opportunities into Salesforce based on contact activity — plus a one-click "Forward to a Friend" email automation.</p>
-            <div class="tags mono"><span>GoHighLevel</span><span>Zapier</span></div>
-          </article>
+          <ol class="steps">
+            <li class="step is-on"><h3>Find the real cause, then build the simplest fix</h3><p>Extra branches and alerts nobody asked for are extra things to support. I'd rather ship less that works.</p></li>
+            <li class="step"><h3>Test it in the sandbox like it's production</h3><p>Every change runs in UAT first, with test scripts, real-looking data and a backup of whatever it touches.</p></li>
+            <li class="step"><h3>The client says yes to that exact change</h3><p>No change reaches production on a general approval. Each deploy gets its own go-ahead.</p></li>
+            <li class="step"><h3>Ship it, write it down, keep it in Git</h3><p>README, handoff notes and version history, so anyone can pick it up, including me six months later.</p></li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <!-- ============ SKILLS ============ -->
-    <section class="section" id="skills">
-      <span class="section__watermark" aria-hidden="true">04</span>
-      <div class="section__head">
-        <h2 class="section__title">Skills &amp; Tools<span class="accent">.</span></h2>
+    <!-- ================= PROJECT INDEX ================= -->
+    <section class="index wrap" id="projects" aria-labelledby="index-title">
+      <div class="index__head">
+        <h2 class="big-title" id="index-title">The <em>full</em> list</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter is-on" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="sf" aria-pressed="false">Salesforce</button>
+          <button type="button" class="filter" data-filter="int" aria-pressed="false">Integrations</button>
+          <button type="button" class="filter" data-filter="data" aria-pressed="false">Data</button>
+          <button type="button" class="filter" data-filter="mkt" aria-pressed="false">Marketing</button>
+        </div>
       </div>
-      <div class="skills" data-reveal>
-        <div class="skills__group">
-          <h4 class="mono">// platform</h4>
-          <div class="tags tags--lg"><span>Salesforce</span><span>Service Cloud</span><span>Sales Cloud</span><span>Experience Cloud</span><span>Litify</span><span>Pardot (MCAE)</span><span>SFMC</span><span>Analytics Studio</span></div>
-        </div>
-        <div class="skills__group">
-          <h4 class="mono">// engineering</h4>
-          <div class="tags tags--lg"><span>Apex</span><span>Visualforce</span><span>Flow</span><span>SQL</span><span>HTML</span><span>CSS</span><span>OOP</span><span>Data Loader</span></div>
-        </div>
-        <div class="skills__group">
-          <h4 class="mono">// martech stack</h4>
-          <div class="tags tags--lg"><span>GoHighLevel</span><span>HubSpot</span><span>Zapier</span><span>ActiveCampaign</span><span>ConvertKit</span><span>Apollo</span><span>Chili Piper</span><span>SendGrid</span></div>
-        </div>
+      <ol class="rows">
+        <li class="row" data-area="int"><span class="row__name">ERP → B2B Commerce image sync</span><span class="row__what">Change-driven image updates from Epicor into the online store</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">Campaign send fix</span><span class="row__what">Serial sends through platform events; 300 failed sends in one run → clean runs</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="int"><span class="row__name">Website configurator → Leads</span><span class="row__what">Quote requests become Leads with 26 fields and a Dutch acknowledgement</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="data"><span class="row__name">Org audit &amp; CRM blueprint</span><span class="row__what">7,534 components analysed; requirements for a custom CRM</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">Release governance</span><span class="row__what">Git for 11 projects, change tracker, 717 UAT-vs-production differences registered</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">B2B store: lists, carriers, ship-to</span><span class="row__what">Sortable, filterable portal lists in LWC; carrier options; web-order address checks</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">Case reopen on customer reply</span><span class="row__what">Closed Cases reopen and the owner is told when a customer writes back</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">Reply alerts &amp; escalation</span><span class="row__what">Queue-aware reply alerts; 3- and 7-day inactivity escalations</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">Sharing across business units</span><span class="row__what">Three business units in one org, separated, with group-based cross-access</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="data"><span class="row__name">Opportunity dashboard</span><span class="row__what">8 charts and 7 reports, generated by script</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">Lead de-duplication</span><span class="row__what">Apex service and batch job matching integration leads by phone</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="data"><span class="row__name">Team performance dashboards</span><span class="row__what">Activity, pipeline and follow-up, inside Professional Edition limits</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">Campaign member snapshots</span><span class="row__what">Lead and contact details frozen onto campaign members for reporting</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="int"><span class="row__name">Zoho → WooCommerce prices</span><span class="row__what">Price-list rates synced to store prices by SKU</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">Custom FSA engine</span><span class="row__what">Visualforce forms, canvas-to-PDF, signature pad, technician approval</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">Litify Med Management &amp; PI routing</span><span class="row__what">Personal-injury case lifecycle and status routing across four objects</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="int"><span class="row__name">GoHighLevel → Salesforce</span><span class="row__what">Opportunities from contact activity, via Zapier</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="int"><span class="row__name">Pardot · Zoom · Salesforce</span><span class="row__what">Webinar attendance synced into campaign statuses</span><span class="row__year">2022–25</span></li>
+        <li class="row" data-area="data"><span class="row__name">Analytics Studio recipes</span><span class="row__what">Executives' call data, with time zones fixed inside the recipe</span><span class="row__year">2022–25</span></li>
+        <li class="row" data-area="mkt"><span class="row__name">Lifecycle tracking &amp; Pardot fields</span><span class="row__what">Lifecycle dates stamped for reporting; fields filled from email activity</span><span class="row__year">2022–25</span></li>
+      </ol>
+      <p class="index__count" aria-live="polite"></p>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="experience wrap" id="experience" aria-labelledby="exp-title">
+      <h2 class="big-title" id="exp-title">Where I've <em>been</em></h2>
+      <div class="exp">
+        <span class="exp__line" aria-hidden="true"><span></span></span>
+        <ol class="exp__list">
+          <li class="job" data-reveal>
+            <p class="job__when">Jan 2026 — now</p>
+            <h3>Biztech Engineer <span>Modeverse Pro</span></h3>
+            <p>Solution architect and developer for six client Salesforce orgs: Sales Cloud, Service Cloud, B2B Commerce, Litify. I lead a two-person team and run discovery up to CIO level. Clients include Amtech Systems, BTU International, Entrepix and APCG.</p>
+          </li>
+          <li class="job" data-reveal>
+            <p class="job__when">Feb 2022 — Dec 2025</p>
+            <h3>Marketing Automation Specialist <span>Mountainise</span></h3>
+            <p>Pardot, Zoom and Salesforce integrations, Analytics Studio dashboards, HTML email campaigns, Engagement Studio journeys, flows.</p>
+          </li>
+          <li class="job" data-reveal>
+            <p class="job__when">Mar 2021 — Feb 2022</p>
+            <h3>Marketing Executive <span>Lucrative.ai</span></h3>
+            <p>SEO, backlinks and content for five brands. Built the Resourcing360 website from scratch.</p>
+          </li>
+          <li class="job" data-reveal>
+            <p class="job__when">2022 — 2026</p>
+            <h3>BS Computer Science Engineering <span>University of Central Punjab</span></h3>
+            <p>Algorithms, databases, AI, computer vision, networking, parallel and distributed computing.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <!-- ============ CONTACT ============ -->
-    <section class="section section--panel contact" id="contact">
-      <span class="section__watermark" aria-hidden="true">05</span>
-      <div class="section__head">
-        <h2 class="section__title">Contact<span class="accent">.</span></h2>
-      </div>
-      <div class="contact__inner" data-reveal>
-        <p class="contact__lead">Have a Salesforce org that needs an architect —<br />or a mar-tech stack that needs untangling?</p>
-        <a class="contact__email" href="mailto:muhammadharishakeel@gmail.com">muhammadharishakeel@gmail.com</a>
-        <div class="contact__links mono">
-          <a href="tel:+923044370537">(+92) 304 4370537</a>
-          <span>·</span>
-          <a href="https://linkedin.com/in/mharisshakeel" target="_blank" rel="noopener">linkedin.com/in/mharisshakeel</a>
-        </div>
+    <!-- ================= TOOLKIT ================= -->
+    <section class="toolkit wrap" aria-labelledby="tools-title">
+      <h2 class="big-title" id="tools-title">The <em>toolkit</em></h2>
+      <div class="chips" data-reveal>
+        <span class="chip chip--big">Apex</span><span class="chip chip--big">LWC</span><span class="chip chip--big">Flow</span><span class="chip">Platform Events</span><span class="chip">Visualforce</span><span class="chip chip--big">B2B Commerce</span><span class="chip">Sales Cloud</span><span class="chip">Service Cloud</span><span class="chip">Experience Cloud</span><span class="chip">Litify</span><span class="chip">Sharing &amp; security</span><span class="chip">Reports &amp; dashboards</span><span class="chip">Analytics Studio</span><span class="chip">Pardot (MCAE)</span><span class="chip">Marketing Cloud</span><span class="chip chip--big">REST &amp; OAuth</span><span class="chip">SF CLI / SFDX</span><span class="chip">Git &amp; GitHub</span><span class="chip">Python</span><span class="chip">PowerShell</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip chip--big">Epicor ERP</span><span class="chip">WordPress</span><span class="chip">WooCommerce</span><span class="chip">Zoho</span><span class="chip">Zoom</span><span class="chip">Slack</span><span class="chip">GoHighLevel</span><span class="chip">HubSpot</span><span class="chip">Zapier</span>
       </div>
     </section>
 
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact__row">
+          <img class="contact__photo" src="haris-headshot.jpg" alt="Portrait of Haris Shakeel" width="160" height="160" loading="lazy" />
+          <p class="contact__kicker">Got a Salesforce org that should do more?</p>
+        </div>
+        <h2 class="contact__title" id="contact-title"><a href="mailto:muhammadharishakeel@gmail.com" class="contact__big">Let's build it<span class="accent">.</span></a></h2>
+        <div class="contact__actions">
+          <button type="button" class="button magnetic copy" data-copy="muhammadharishakeel@gmail.com"><span class="copy__label">Copy my email</span></button>
+          <a class="button button--ghost magnetic" href="https://linkedin.com/in/mharisshakeel" target="_blank" rel="noopener"><span>LinkedIn ↗</span></a>
+          <a class="button button--ghost magnetic" href="tel:+923044370537"><span>+92 304 4370537</span></a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer mono">
-    <span>© 2026 M. Haris Shakeel</span>
-    <span>Lahore, Pakistan</span>
+  <footer class="foot wrap">
+    <span>© 2026 Haris Shakeel · Lahore, Pakistan</span>
+    <a href="#main">Back to top ↑</a>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
-  <script type="importmap">
-    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
-  </script>
-  <script type="module" src="main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="main.js" defer></script>
 </body>
 </html>

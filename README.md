@@ -1,47 +1,40 @@
-# Haris Portfolio
+# Haris Shakeel — portfolio
 
-A single-page portfolio for M. Haris Shakeel — Biztech Engineer & Salesforce Solution Architect — built with vanilla HTML/CSS/JS, [Three.js](https://threejs.org/) for the animated background, and [GSAP](https://gsap.com/) (ScrollTrigger + SplitText) for the entrance and scroll-driven animations.
+Personal portfolio of M. Haris Shakeel, Salesforce developer and solution architect. Live at **https://harisshakeel.netlify.app** (Netlify deploys `main`; GitHub Pages also builds from `main`).
 
-## Features
+## What's here
 
-- Full-viewport Three.js scene: a waving, colored particle terrain with ambient dust, parallaxing with the mouse and scroll
-- GSAP hero entrance with a character-split title reveal
-- Infinite marquee ticker that speeds up with scroll velocity
-- Pinned horizontal scroll through the Projects section on desktop (falls back to a vertical grid on mobile)
-- Custom cursor with magnetic buttons, scroll-triggered reveals, and animated stat counters
-- Placeholder frame for a profile photo in the About section (swap-in instructions included as an HTML comment)
+| Path | What it is |
+|---|---|
+| `index.html`, `style.css`, `main.js` | The site (v3, Dec 2026): animated network hero (canvas), GSAP ScrollTrigger for the horizontal case studies and pinned release pipeline; no build step |
+| `MY_Resume.pdf` | The résumé linked from the site, built from `resume/` |
+| `resume/haris-shakeel-resume.tex` | Résumé source in LaTeX |
+| `haris-headshot.jpg`, `haris-signature-photo.png` | Photos (site and email signature) |
 
-## Running locally
-
-This is a static site with no build step — it just needs to be served over HTTP (opening `index.html` directly via `file://` will break the ES module import for Three.js).
+## Run locally
 
 ```bash
-# from the project root
-python3 -m http.server 4173
+python -m http.server 4173
 ```
 
-Then open **http://localhost:4173** in your browser.
+Then open http://localhost:4173.
 
-Any other static server works too, e.g.:
+## Update the résumé
 
 ```bash
-npx serve .
+cd resume
+pdflatex haris-shakeel-resume.tex
+cp haris-shakeel-resume.pdf ../MY_Resume.pdf
 ```
 
-## Adding your photo
+## Earlier versions
 
-In [`index.html`](index.html), find the `<!-- IMAGE PLACEHOLDER -->` comment inside the `about__photo` block and replace the placeholder `div` with:
+- Tag `v1-design`: the original Three.js/GSAP design.
+- Tag `v1.1-content`: the original design with the 2026 content and numbers.
+- Tag `v2-editorial`: the light editorial redesign.
 
-```html
-<img src="your-photo.jpg" alt="M. Haris Shakeel" />
-```
+Check out a tag to see or restore it, e.g. `git checkout v1-design`.
 
-Drop the image file in the project root (or update the `src` path) — the surrounding CSS already sizes and frames it correctly.
+## Publishing
 
-## Project structure
-
-```
-index.html      # markup and content
-style.css       # theme, layout, responsive styles
-main.js         # Three.js scene + GSAP animations
-```
+Work on a branch and open a pull request: Netlify builds a deploy preview for it. Merging into `main` publishes the site.
