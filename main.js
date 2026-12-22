@@ -321,12 +321,13 @@ document.querySelectorAll("[data-reveal]").forEach((el, i) => {
 /* ---- stat counters ---- */
 document.querySelectorAll(".stat__num").forEach((el) => {
   const target = +el.dataset.count;
-  gsap.to(el, {
+  const counter = { value: 0 };
+  gsap.to(counter, {
     scrollTrigger: { trigger: el, start: "top 90%" },
-    innerText: target,
+    value: target,
     duration: 1.6,
-    snap: { innerText: 1 },
     ease: "power2.out",
+    onUpdate: () => { el.textContent = Math.round(counter.value).toLocaleString("en-US"); },
   });
 });
 
