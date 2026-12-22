@@ -6,7 +6,7 @@ Personal portfolio of M. Haris Shakeel, Salesforce developer and solution archit
 
 | Path | What it is |
 |---|---|
-| `index.html`, `style.css`, `main.js` | The site (v2, Dec 2026): plain HTML/CSS and a small script, no build step, no frameworks |
+| `index.html`, `style.css`, `main.js` | The site (v3, Dec 2026): animated network hero (canvas), GSAP ScrollTrigger for the horizontal case studies and pinned release pipeline; no build step |
 | `MY_Resume.pdf` | The résumé linked from the site, built from `resume/` |
 | `resume/haris-shakeel-resume.tex` | Résumé source in LaTeX |
 | `haris-headshot.jpg`, `haris-signature-photo.png` | Photos (site and email signature) |
@@ -31,6 +31,7 @@ cp haris-shakeel-resume.pdf ../MY_Resume.pdf
 
 - Tag `v1-design`: the original Three.js/GSAP design.
 - Tag `v1.1-content`: the original design with the 2026 content and numbers.
+- Tag `v2-editorial`: the light editorial redesign.
 
 Check out a tag to see or restore it, e.g. `git checkout v1-design`.
 
