@@ -11,13 +11,15 @@
   <meta property="og:image" content="haris-headshot.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
   <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span></span></div>
 
   <header class="top">
     <div class="wrap top__inner">
@@ -35,6 +37,7 @@
 
     <!-- ================= HERO ================= -->
     <section class="hero" aria-label="Introduction">
+      <canvas class="hero__aurora" aria-hidden="true"></canvas>
       <canvas class="hero__net" aria-hidden="true"></canvas>
       <div class="wrap hero__inner">
         <p class="hero__status"><span class="pulse"></span>Building at Modeverse Pro · Lahore → US &amp; Europe</p>
@@ -45,15 +48,15 @@
           <span class="line"><span class="word">your</span> <span class="word">business</span> <span class="word">runs</span> <span class="word">on.</span></span>
         </h1>
         <p class="hero__lead">
-          I'm Haris — Salesforce developer and solution architect. ERPs, online stores, websites and
-          marketing tools, wired into one CRM that sales and service teams rely on every day.
+          I'm Haris, a Salesforce developer and solution architect. I wire ERPs, online stores, websites and
+          marketing tools into one CRM that sales and service teams rely on every day.
         </p>
         <div class="hero__actions">
           <a class="button magnetic" href="#work"><span>See the work</span></a>
           <a class="button button--ghost magnetic" href="MY_Resume.pdf" download><span>Résumé (PDF)</span></a>
         </div>
       </div>
-      <a class="hero__scroll" href="#numbers" aria-label="Scroll to numbers"><span></span></a>
+      <a class="hero__scroll" href="#glance" aria-label="Scroll down"><span></span></a>
     </section>
 
     <!-- ================= MARQUEE ================= -->
@@ -64,27 +67,56 @@
       </div>
     </div>
 
-    <!-- ================= NUMBERS ================= -->
-    <section class="numbers wrap" id="numbers" aria-label="In numbers">
-      <div class="num" data-reveal>
-        <p class="num__value"><span data-count="5">5</span>+</p>
-        <p class="num__label">years in CRM &amp; marketing tech</p>
-        <span class="num__bar"><span style="--w:50%"></span></span>
-      </div>
-      <div class="num" data-reveal>
-        <p class="num__value"><span data-count="30">30</span>+</p>
-        <p class="num__label">projects delivered</p>
-        <span class="num__bar"><span style="--w:100%"></span></span>
-      </div>
-      <div class="num" data-reveal>
-        <p class="num__value"><span data-count="10">10</span>+</p>
-        <p class="num__label">clients in 4 countries</p>
-        <span class="num__bar"><span style="--w:70%"></span></span>
-      </div>
-      <div class="num" data-reveal>
-        <p class="num__value"><span data-count="6">6</span></p>
-        <p class="num__label">systems wired into Salesforce</p>
-        <span class="num__bar"><span style="--w:60%"></span></span>
+    <!-- ================= AT A GLANCE (bento) ================= -->
+    <section class="glance wrap" id="glance" aria-labelledby="glance-title">
+      <p class="eyebrow" data-scramble><span>01</span>At a glance</p>
+      <h2 class="big-title" id="glance-title">Remote from Lahore, <em>shipping</em> worldwide</h2>
+
+      <div class="bento">
+        <article class="card card--globe" data-reveal>
+          <canvas class="globe" aria-hidden="true"></canvas>
+          <div class="card__over">
+            <p class="card__kicker">Clients</p>
+            <p class="card__big"><span data-count="10">10</span>+</p>
+            <p class="card__label">in the US, the Netherlands and Germany, on their working hours. <span class="hint-drag">Drag the globe.</span></p>
+          </div>
+        </article>
+
+        <article class="card card--num" data-reveal>
+          <p class="card__kicker">Projects</p>
+          <p class="card__big"><span data-count="30">30</span>+</p>
+          <p class="card__label">delivered, from small fixes to full integrations</p>
+          <svg class="spark" viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46 C30 44 45 40 70 34 S110 30 130 20 S170 8 200 4" /></svg>
+        </article>
+
+        <article class="card card--num" data-reveal>
+          <p class="card__kicker">Years</p>
+          <p class="card__big"><span data-count="5">5</span>+</p>
+          <p class="card__label">in marketing tech and CRM, since 2021</p>
+          <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="half"></i></div>
+        </article>
+
+        <article class="card card--term" data-reveal>
+          <div class="win"><i></i><i></i><i></i><span>release.log</span></div>
+          <pre class="term" aria-label="Example deployment log: tests pass and the deploy succeeds"></pre>
+        </article>
+
+        <article class="card card--code" data-reveal>
+          <div class="win"><i></i><i></i><i></i><span>CaseReopenService.cls</span></div>
+          <div class="code">
+            <pre class="code__size" aria-hidden="true"></pre>
+            <pre class="code__live" aria-label="Sample Apex code"></pre>
+          </div>
+        </article>
+
+        <article class="card card--orgs" data-reveal>
+          <p class="card__kicker">Right now</p>
+          <p class="card__big"><span data-count="6">6</span></p>
+          <p class="card__label">client Salesforce orgs I design and build for</p>
+          <ul class="orbit" aria-hidden="true">
+            <li>Sales</li><li>Service</li><li>B2B</li><li>Experience</li><li>Litify</li><li>CRM Analytics</li>
+          </ul>
+        </article>
       </div>
     </section>
 
@@ -92,12 +124,16 @@
     <section class="work" id="work" aria-labelledby="work-title">
       <div class="work__pin">
         <div class="wrap work__head">
-          <h2 class="big-title" id="work-title">Selected <em>work</em></h2>
+          <div>
+            <p class="eyebrow" data-scramble><span>02</span>Case studies</p>
+            <h2 class="big-title" id="work-title">Selected <em>work</em></h2>
+          </div>
           <p class="work__hint">Real problems, real numbers. <span class="hint-desktop">Keep scrolling →</span></p>
         </div>
         <div class="work__track">
 
           <article class="case">
+            <span class="case__num" aria-hidden="true">01</span>
             <div class="case__viz" aria-hidden="true">
               <svg viewBox="0 0 400 180">
                 <g class="flow">
@@ -109,13 +145,14 @@
                 <g class="node node--hot"><rect x="270" y="60" width="120" height="60" rx="14" /><text x="330" y="96">B2B Store</text></g>
               </svg>
             </div>
-            <p class="case__tag">B2B Commerce · Apex REST · 2026</p>
+            <p class="case__tag" data-scramble>B2B Commerce · Apex REST · 2026</p>
             <h3>Product images flow from the ERP into the store, by themselves.</h3>
             <p>The ERP pings an Apex REST endpoint when a picture changes. Salesforce pulls it, updates product media and CMS, and refreshes search. No polling, no copying files by hand.</p>
             <dl class="case__stats"><div><dt>37</dt><dd>automated tests</dd></div><div><dt>0</dt><dd>polling jobs</dd></div></dl>
           </article>
 
           <article class="case case--accent">
+            <span class="case__num" aria-hidden="true">02</span>
             <div class="case__viz" aria-hidden="true">
               <svg viewBox="0 0 400 180">
                 <g class="bars">
@@ -128,13 +165,14 @@
                 <text class="viz-label" x="330" y="172">after</text>
               </svg>
             </div>
-            <p class="case__tag">Sales Cloud · Platform Events · 2026</p>
+            <p class="case__tag" data-scramble>Sales Cloud · Platform Events · 2026</p>
             <h3>A production email campaign that stopped failing.</h3>
             <p>Parallel batches were locking the same accounts and dropping emails. I moved sending to a platform event processed one at a time, then cleared out piled-up follow-up tasks.</p>
             <dl class="case__stats"><div><dt>300</dt><dd>failed sends in one run → clean runs</dd></div><div><dt>2,750</dt><dd>duplicate tasks removed</dd></div></dl>
           </article>
 
           <article class="case">
+            <span class="case__num" aria-hidden="true">03</span>
             <div class="case__viz" aria-hidden="true">
               <svg viewBox="0 0 400 180">
                 <g class="form">
@@ -149,13 +187,14 @@
                 <g class="node node--hot"><rect x="265" y="60" width="120" height="60" rx="14" /><text x="325" y="96">New Lead</text></g>
               </svg>
             </div>
-            <p class="case__tag">Web-to-Lead · Flow · WordPress · 2026</p>
+            <p class="case__tag" data-scramble>Web-to-Lead · Flow · WordPress · 2026</p>
             <h3>A Dutch car-service quote form that lands in Salesforce.</h3>
             <p>Every request now becomes a Lead with vehicle, service and price, routed to sales. Customers get a Dutch acknowledgement; spam gets stopped at the door.</p>
             <dl class="case__stats"><div><dt>26</dt><dd>fields per lead</dd></div><div><dt>Live</dt><dd>since Oct 2026</dd></div></dl>
           </article>
 
           <article class="case">
+            <span class="case__num" aria-hidden="true">04</span>
             <div class="case__viz" aria-hidden="true">
               <svg viewBox="0 0 400 180">
                 <g class="grid">
@@ -166,7 +205,7 @@
                 <rect class="scan" x="20" y="18" width="4" height="144" rx="2" />
               </svg>
             </div>
-            <p class="case__tag">Architecture · SF CLI · Python · 2026</p>
+            <p class="case__tag" data-scramble>Architecture · SF CLI · Python · 2026</p>
             <h3>A full X-ray of a production org, and a blueprint to replace it.</h3>
             <p>Data model, automation, security and field usage, collected by read-only scripts anyone can re-run, then turned into the requirements for a custom CRM.</p>
             <dl class="case__stats"><div><dt>7,534</dt><dd>components analysed</dd></div><div><dt>1</dt><dd>requirements spec</dd></div></dl>
@@ -180,6 +219,7 @@
     <section class="process" id="process" aria-labelledby="process-title">
       <div class="process__pin">
         <div class="wrap">
+          <p class="eyebrow" data-scramble><span>03</span>Process</p>
           <h2 class="big-title" id="process-title">How a change <em>ships</em></h2>
           <p class="process__sub">Clients hand me their production orgs. This is why they sleep well.</p>
           <div class="pipe" aria-hidden="true">
@@ -192,10 +232,10 @@
             </ol>
           </div>
           <ol class="steps">
-            <li class="step is-on"><h3>Find the real cause, then build the simplest fix</h3><p>Extra branches and alerts nobody asked for are extra things to support. I'd rather ship less that works.</p></li>
-            <li class="step"><h3>Test it in the sandbox like it's production</h3><p>Every change runs in UAT first, with test scripts, real-looking data and a backup of whatever it touches.</p></li>
-            <li class="step"><h3>The client says yes to that exact change</h3><p>No change reaches production on a general approval. Each deploy gets its own go-ahead.</p></li>
-            <li class="step"><h3>Ship it, write it down, keep it in Git</h3><p>README, handoff notes and version history, so anyone can pick it up, including me six months later.</p></li>
+            <li class="step is-on"><span class="step__n">01</span><h3>Find the real cause, then build the simplest fix</h3><p>Extra branches and alerts nobody asked for are extra things to support. I'd rather ship less that works.</p></li>
+            <li class="step"><span class="step__n">02</span><h3>Test it in the sandbox like it's production</h3><p>Every change runs in UAT first, with test scripts, real-looking data and a backup of whatever it touches.</p></li>
+            <li class="step"><span class="step__n">03</span><h3>The client says yes to that exact change</h3><p>No change reaches production on a general approval. Each deploy gets its own go-ahead.</p></li>
+            <li class="step"><span class="step__n">04</span><h3>Ship it, write it down, keep it in Git</h3><p>README, handoff notes and version history, so anyone can pick it up, including me six months later.</p></li>
           </ol>
         </div>
       </div>
@@ -204,8 +244,12 @@
     <!-- ================= PROJECT INDEX ================= -->
     <section class="index wrap" id="projects" aria-labelledby="index-title">
       <div class="index__head">
-        <h2 class="big-title" id="index-title">The <em>full</em> list</h2>
+        <div>
+          <p class="eyebrow" data-scramble><span>04</span>Everything else</p>
+          <h2 class="big-title" id="index-title">The <em>full</em> list</h2>
+        </div>
         <div class="filters" role="group" aria-label="Filter projects">
+          <span class="filters__pill" aria-hidden="true"></span>
           <button type="button" class="filter is-on" data-filter="all" aria-pressed="true">All</button>
           <button type="button" class="filter" data-filter="sf" aria-pressed="false">Salesforce</button>
           <button type="button" class="filter" data-filter="int" aria-pressed="false">Integrations</button>
@@ -228,9 +272,9 @@
         <li class="row" data-area="data"><span class="row__name">Team performance dashboards</span><span class="row__what">Activity, pipeline and follow-up, inside Professional Edition limits</span><span class="row__year">2026</span></li>
         <li class="row" data-area="sf"><span class="row__name">Campaign member snapshots</span><span class="row__what">Lead and contact details frozen onto campaign members for reporting</span><span class="row__year">2026</span></li>
         <li class="row" data-area="int"><span class="row__name">Zoho → WooCommerce prices</span><span class="row__what">Price-list rates synced to store prices by SKU</span><span class="row__year">2026</span></li>
-        <li class="row" data-area="sf"><span class="row__name">Custom FSA engine</span><span class="row__what">Visualforce forms, canvas-to-PDF, signature pad, technician approval</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="sf"><span class="row__name">Field Service Activity engine</span><span class="row__what">Visualforce forms, canvas-to-PDF, signature pad, technician approval</span><span class="row__year">2026</span></li>
         <li class="row" data-area="sf"><span class="row__name">Litify Med Management &amp; PI routing</span><span class="row__what">Personal-injury case lifecycle and status routing across four objects</span><span class="row__year">2026</span></li>
-        <li class="row" data-area="int"><span class="row__name">GoHighLevel → Salesforce</span><span class="row__what">Opportunities from contact activity, via Zapier</span><span class="row__year">2026</span></li>
+        <li class="row" data-area="mkt"><span class="row__name">Pardot → HubSpot &amp; GoHighLevel</span><span class="row__what">Client email marketing moved off Pardot, with HTML campaigns rebuilt</span><span class="row__year">2022–25</span></li>
         <li class="row" data-area="int"><span class="row__name">Pardot · Zoom · Salesforce</span><span class="row__what">Webinar attendance synced into campaign statuses</span><span class="row__year">2022–25</span></li>
         <li class="row" data-area="data"><span class="row__name">Analytics Studio recipes</span><span class="row__what">Executives' call data, with time zones fixed inside the recipe</span><span class="row__year">2022–25</span></li>
         <li class="row" data-area="mkt"><span class="row__name">Lifecycle tracking &amp; Pardot fields</span><span class="row__what">Lifecycle dates stamped for reporting; fields filled from email activity</span><span class="row__year">2022–25</span></li>
@@ -240,29 +284,30 @@
 
     <!-- ================= EXPERIENCE ================= -->
     <section class="experience wrap" id="experience" aria-labelledby="exp-title">
+      <p class="eyebrow" data-scramble><span>05</span>Career</p>
       <h2 class="big-title" id="exp-title">Where I've <em>been</em></h2>
       <div class="exp">
         <span class="exp__line" aria-hidden="true"><span></span></span>
         <ol class="exp__list">
           <li class="job" data-reveal>
-            <p class="job__when">Jan 2026 — now</p>
-            <h3>Biztech Engineer <span>Modeverse Pro</span></h3>
-            <p>Solution architect and developer for six client Salesforce orgs: Sales Cloud, Service Cloud, B2B Commerce, Litify. I lead a two-person team and run discovery up to CIO level. Clients include Amtech Systems, BTU International, Entrepix and APCG.</p>
+            <p class="job__when" data-scramble>Jan 2026 — now</p>
+            <h3>Senior Salesforce Engineer &amp; Solution Architect <span>Modeverse Pro</span></h3>
+            <p>Design and build for six client Salesforce orgs: Sales Cloud, Service Cloud, B2B Commerce, Experience Cloud, Litify. I lead a two-person team, run discovery up to CIO level and put every project through one release process. Clients include Amtech Systems, BTU International, Entrepix and APCG.</p>
           </li>
           <li class="job" data-reveal>
-            <p class="job__when">Feb 2022 — Dec 2025</p>
+            <p class="job__when" data-scramble>Feb 2022 — Dec 2025</p>
             <h3>Marketing Automation Specialist <span>Mountainise</span></h3>
-            <p>Pardot, Zoom and Salesforce integrations, Analytics Studio dashboards, HTML email campaigns, Engagement Studio journeys, flows.</p>
+            <p>7+ client projects on orgs of up to 3 million records: Salesforce administration, security and sharing, Flow and Apex, Pardot end to end, Analytics Studio dashboards, and email marketing moved to HubSpot and GoHighLevel.</p>
           </li>
           <li class="job" data-reveal>
-            <p class="job__when">Mar 2021 — Feb 2022</p>
+            <p class="job__when" data-scramble>Mar 2021 — Feb 2022</p>
             <h3>Marketing Executive <span>Lucrative.ai</span></h3>
             <p>SEO, backlinks and content for five brands. Built the Resourcing360 website from scratch.</p>
           </li>
           <li class="job" data-reveal>
-            <p class="job__when">2022 — 2026</p>
+            <p class="job__when" data-scramble>Graduated 2026</p>
             <h3>BS Computer Science Engineering <span>University of Central Punjab</span></h3>
-            <p>Algorithms, databases, AI, computer vision, networking, parallel and distributed computing.</p>
+            <p>Completed alongside full-time work. Algorithms, databases, AI, networking, parallel and distributed computing.</p>
           </li>
         </ol>
       </div>
@@ -270,9 +315,29 @@
 
     <!-- ================= TOOLKIT ================= -->
     <section class="toolkit wrap" aria-labelledby="tools-title">
+      <p class="eyebrow" data-scramble><span>06</span>Stack</p>
       <h2 class="big-title" id="tools-title">The <em>toolkit</em></h2>
-      <div class="chips" data-reveal>
-        <span class="chip chip--big">Apex</span><span class="chip chip--big">LWC</span><span class="chip chip--big">Flow</span><span class="chip">Platform Events</span><span class="chip">Visualforce</span><span class="chip chip--big">B2B Commerce</span><span class="chip">Sales Cloud</span><span class="chip">Service Cloud</span><span class="chip">Experience Cloud</span><span class="chip">Litify</span><span class="chip">Sharing &amp; security</span><span class="chip">Reports &amp; dashboards</span><span class="chip">Analytics Studio</span><span class="chip">Pardot (MCAE)</span><span class="chip">Marketing Cloud</span><span class="chip chip--big">REST &amp; OAuth</span><span class="chip">SF CLI / SFDX</span><span class="chip">Git &amp; GitHub</span><span class="chip">Python</span><span class="chip">PowerShell</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip chip--big">Epicor ERP</span><span class="chip">WordPress</span><span class="chip">WooCommerce</span><span class="chip">Zoho</span><span class="chip">Zoom</span><span class="chip">Slack</span><span class="chip">GoHighLevel</span><span class="chip">HubSpot</span><span class="chip">Zapier</span>
+      <div class="kits">
+        <div class="kit" data-reveal>
+          <h3><span>{ }</span>Build</h3>
+          <div class="chips"><span class="chip chip--big">Apex</span><span class="chip chip--big">LWC</span><span class="chip chip--big">Flow</span><span class="chip">Platform Events</span><span class="chip">Visualforce</span><span class="chip">SOQL</span><span class="chip">JavaScript</span><span class="chip">Python</span></div>
+        </div>
+        <div class="kit" data-reveal>
+          <h3><span>☁</span>Platform</h3>
+          <div class="chips"><span class="chip chip--big">B2B Commerce</span><span class="chip">Sales Cloud</span><span class="chip">Service Cloud</span><span class="chip">Experience Cloud</span><span class="chip">Litify</span><span class="chip">Sharing &amp; security</span><span class="chip">Reports &amp; dashboards</span></div>
+        </div>
+        <div class="kit" data-reveal>
+          <h3><span>⇄</span>Connect</h3>
+          <div class="chips"><span class="chip chip--big">REST &amp; OAuth</span><span class="chip chip--big">Epicor ERP</span><span class="chip">WordPress</span><span class="chip">WooCommerce</span><span class="chip">Zoho</span><span class="chip">Zoom</span><span class="chip">Zapier</span></div>
+        </div>
+        <div class="kit" data-reveal>
+          <h3><span>◎</span>Data &amp; marketing</h3>
+          <div class="chips"><span class="chip chip--big">Pardot (MCAE)</span><span class="chip">CRM Analytics</span><span class="chip">HubSpot</span><span class="chip">GoHighLevel</span><span class="chip">SQL</span><span class="chip">Data Loader</span></div>
+        </div>
+        <div class="kit kit--wide" data-reveal>
+          <h3><span>⌘</span>Ship</h3>
+          <div class="chips"><span class="chip chip--big">SF CLI / SFDX</span><span class="chip chip--big">Git &amp; GitHub</span><span class="chip">PowerShell</span><span class="chip">Jira</span><span class="chip">ClickUp</span></div>
+        </div>
       </div>
     </section>
 
@@ -280,10 +345,16 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <div class="contact__row">
-          <img class="contact__photo" src="haris-headshot.jpg" alt="Portrait of Haris Shakeel" width="160" height="160" loading="lazy" />
+          <div class="badge">
+            <svg class="badge__ring" viewBox="0 0 200 200" aria-hidden="true">
+              <defs><path id="ring" d="M100 100 m-82 0 a82 82 0 1 1 164 0 a82 82 0 1 1 -164 0" /></defs>
+              <text><textPath href="#ring">Salesforce ✦ Integrations ✦ Automation ✦ Salesforce ✦ Integrations ✦ Automation ✦</textPath></text>
+            </svg>
+            <img class="contact__photo" src="haris-headshot.jpg" alt="Portrait of Haris Shakeel" width="160" height="160" loading="lazy" />
+          </div>
           <p class="contact__kicker">Got a Salesforce org that should do more?</p>
         </div>
-        <h2 class="contact__title" id="contact-title"><a href="mailto:muhammadharishakeel@gmail.com" class="contact__big">Let's build it<span class="accent">.</span></a></h2>
+        <h2 class="contact__title" id="contact-title"><a href="mailto:muhammadharishakeel@gmail.com" class="contact__big" data-letters>Let's build it<span class="accent">.</span></a></h2>
         <div class="contact__actions">
           <button type="button" class="button magnetic copy" data-copy="muhammadharishakeel@gmail.com"><span class="copy__label">Copy my email</span></button>
           <a class="button button--ghost magnetic" href="https://linkedin.com/in/mharisshakeel" target="_blank" rel="noopener"><span>LinkedIn ↗</span></a>
@@ -295,11 +366,13 @@
 
   <footer class="foot wrap">
     <span>© 2026 Haris Shakeel · Lahore, Pakistan</span>
+    <span class="clock">Lahore time <b class="clock__time">--:--</b></span>
     <a href="#main">Back to top ↑</a>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
   <script src="main.js" defer></script>
 </body>
 </html>
