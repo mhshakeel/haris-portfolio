@@ -8,7 +8,8 @@ Personal portfolio of M. Haris Shakeel, Salesforce developer and solution archit
 |---|---|
 | `index.html`, `style.css`, `main.js` | The site (v3, Dec 2026): animated network hero (canvas), GSAP ScrollTrigger for the horizontal case studies and pinned release pipeline; no build step |
 | `MY_Resume.pdf` | The résumé linked from the site, built from `resume/` |
-| `resume/haris-shakeel-resume.tex` | Résumé source in LaTeX |
+| `resume/haris-shakeel-resume.tex` | Résumé source in LaTeX (two pages; the site links this one) |
+| `resume/haris-shakeel-resume-1page.tex` | One-page version for applications that ask for it |
 | `haris-headshot.jpg`, `haris-signature-photo.png` | Photos (site and email signature) |
 
 ## Run locally

@@ -1,6 +1,7 @@
-% Résumé of M. Haris Shakeel
+% Résumé of M. Haris Shakeel (two-page version)
 % Build: pdflatex haris-shakeel-resume.tex   (MiKTeX / TeX Live; packages install on first run)
 % Output is copied to ../MY_Resume.pdf for the website.
+% A one-page version lives in haris-shakeel-resume-1page.tex.
 
 \documentclass[letterpaper,10pt]{article}
 
@@ -25,16 +26,19 @@
 \raggedright
 \setlength{\tabcolsep}{0in}
 
-\titleformat{\section}{\vspace{-5pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule\vspace{-4pt}]
+\titleformat{\section}{\vspace{-2pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule\vspace{-2pt}]
 
+% \role{title}{company}{dates}{one-line context}
 \newcommand{\role}[4]{%
   \item[]\begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
     \textbf{#1} \textit{\small · #2} & \textbf{\small #3} \\
   \end{tabular*}%
   \if\relax\detokenize{#4}\relax\else\\[-1pt]{\small\textit{#4}}\fi\vspace{-4pt}}
-\newcommand{\itemsStart}{\begin{itemize}[leftmargin=0.15in,itemsep=1pt,topsep=3pt,label=\textbullet]\small}
-\newcommand{\itemsEnd}{\end{itemize}\vspace{-3pt}}
-\newcommand{\entriesStart}{\begin{itemize}[leftmargin=0in,label={}]}
+% \project{name}{context and year}
+\newcommand{\project}[2]{\item[]\begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}\textbf{#1} & \small\textit{#2} \\\end{tabular*}\vspace{-5pt}}
+\newcommand{\itemsStart}{\begin{itemize}[leftmargin=0.15in,itemsep=1.5pt,topsep=3pt,label=\textbullet]\small}
+\newcommand{\itemsEnd}{\end{itemize}\vspace{1pt}}
+\newcommand{\entriesStart}{\begin{itemize}[leftmargin=0in,label={},itemsep=3pt]}
 \newcommand{\entriesEnd}{\end{itemize}}
 
 \begin{document}
@@ -42,7 +46,7 @@
 %----------------------------------------------------------------- HEADER
 \begin{center}
   {\Huge \textbf{M. Haris Shakeel}} \\ \vspace{3pt}
-  \small Salesforce Developer \& Solution Architect · Lahore, Pakistan \\ \vspace{2pt}
+  \small CRM Solutions Engineer · Salesforce, Integrations \& Marketing Automation · Lahore, Pakistan \\ \vspace{2pt}
   \small (+92) 304 4370537 ~·~
   \href{mailto:muhammadharishakeel@gmail.com}{muhammadharishakeel@gmail.com} ~·~
   \href{https://linkedin.com/in/mharisshakeel}{linkedin.com/in/mharisshakeel} ~·~
@@ -52,60 +56,114 @@
 
 %----------------------------------------------------------------- SUMMARY
 \section{Summary}
-\small Salesforce developer and solution architect with \textbf{5+ years} in CRM and marketing technology.
-I design, build and ship Salesforce for clients in the US and Europe: Apex, Flow and LWC, B2B Commerce,
-sharing and security, and integrations with ERPs, websites and e-commerce. \textbf{30+ projects} delivered
-for \textbf{10+ clients}, every one through UAT, client sign-off and version control.
+\small
+CRM engineer with \textbf{5+ years} across marketing, marketing automation and Salesforce development.
+I started in SEO and content, moved into Pardot and campaign automation, and now design and build
+Salesforce systems for clients in the US and Europe, from Apex and LWC to ERP and website integrations.
+\textbf{30+ projects} for \textbf{10+ clients} so far. Comfortable beyond Salesforce too: GoHighLevel,
+HubSpot, Zoho and WooCommerce. I care about shipping carefully: sandbox first, client sign-off, then production.
 
 %----------------------------------------------------------------- EXPERIENCE
 \section{Experience}
 \entriesStart
-\role{Biztech Engineer}{Modeverse Pro}{Jan 2026 -- Present}{Salesforce and CRM consultancy · clients in the US, the Netherlands and Germany}
+
+\role{CRM Solutions Engineer (Biztech Engineer)}{Modeverse Pro}{Jan 2026 -- Present}{Salesforce and CRM consultancy. Clients in the US, the Netherlands and Germany.}
 \itemsStart
-  \item Solution architect and developer for \textbf{6 client Salesforce orgs} (Sales Cloud, Service Cloud, B2B Commerce, Litify), including one org shared by \textbf{3 business units}; lead a two-person team and run discovery with stakeholders up to CIO level.
-  \item Designed an event-driven \textbf{Epicor ERP $\rightarrow$ B2B Commerce} image sync: ERP change notifications hit an Apex REST endpoint (OAuth client credentials), Salesforce pulls the image into product media and CMS. Replaced polling with \textbf{0 scheduled jobs}; \textbf{37 automated tests}.
-  \item Fixed a failing production email campaign by moving sends from parallel batches to a serial, platform-event flow: a run with \textbf{300 failed sends} became clean runs, and \textbf{2,750 duplicate tasks} were removed.
-  \item Audited a \textbf{7,534-component} production org (data model, automation, security, field usage) and wrote the requirements specification for a custom CRM to replace it.
-  \item Sales enablement for a 3-unit org: auto-numbered Opportunity Number backfilled on \textbf{8,241 records}, a sharing fix that opened a rep's pipeline to the quoting team, a pipeline-by-quarter report, and a scoped owner-transfer permission (custom permission, validation rule, Apex tests) that keeps ERP-synced accounts locked.
-  \item Connected a Dutch car-services company's online configurator to Salesforce: \textbf{26 lead fields}, bilingual notifications, spam protection; live in production.
-  \item Shipped B2B Commerce portal features in LWC and Apex (carrier options, ship-to checks, sortable lists), Case automation (reopen on reply, reply alerts, 3- and 7-day escalations) and a script-generated dashboard (\textbf{8 charts, 7 reports}).
-  \item Set up release governance for \textbf{11 client projects}: private Git repos with automatic sync, a production change-request tracker, and a register of \textbf{717} UAT-vs-production differences before a sandbox refresh.
+  \item Lead developer and solution architect for \textbf{6 client Salesforce orgs} (Sales Cloud, Service Cloud, B2B Commerce, Litify), including a single org shared by \textbf{3 business units}.
+  \item Lead a two-person team. Run discovery calls with client stakeholders up to CIO level, turn requests into designs, and handle client communication.
+  \item Own each change end to end: build, test scripts in UAT, client sign-off, CLI deploy to production, and the handoff notes afterwards.
+  \item Integrate Salesforce with Epicor ERP, WordPress, WooCommerce and Zoho, and support clients on GoHighLevel.
+  \item Brought \textbf{11 client projects} under version control, with private Git repos, an hourly sync, and a change-request tracker for production releases.
+  \item Write the proposals, technical documentation and admin guides that go to clients.
 \itemsEnd
 
-\role{Marketing Automation Specialist}{Mountainise, Inc.}{Feb 2022 -- Dec 2025}{Bespoke MarTech, data integration and CRM solutions}
+\role{Marketing Automation Specialist}{Mountainise, Inc.}{Feb 2022 -- Dec 2025}{MarTech, data integration and CRM agency. Almost four years, from campaign work to building automation and reporting on Salesforce.}
 \itemsStart
-  \item Built Pardot (MCAE), Zoom and Salesforce integrations that sync webinar attendance into campaign statuses.
-  \item Built Analytics Studio recipes, datasets and dashboards for executives' call data, including time-zone alignment.
-  \item Designed HTML email campaigns, Engagement Studio journeys, automation rules and Salesforce flows.
+  \item Started on email: designed HTML emails in code and in builders, and ran campaigns end to end, from list building to send and reporting.
+  \item Took over Pardot (MCAE) automation: automation rules, Engagement Studio journeys, and custom fields filled in from what recipients did in emails.
+  \item Connected Pardot, Zoom Webinar and Salesforce campaigns so attendance updated campaign statuses on its own, and managed the webinar programme around it.
+  \item Moved into Salesforce itself: built flows (one stamped lifecycle-stage dates so reports could show each lead's full journey), page layouts, fields and objects.
+  \item Built Analytics Studio recipes, datasets and dashboards for executives' call data, and solved a time-zone mismatch between clients and the Analytics Studio inside the recipe.
+  \item Worked across the wider client stack: HubSpot, ActiveCampaign, ConvertKit, SendGrid, Apollo and Chili Piper.
 \itemsEnd
 
-\role{Marketing Executive}{Lucrative.ai}{Mar 2021 -- Feb 2022}{}
+\role{Marketing Executive}{Lucrative.ai}{Mar 2021 -- Feb 2022}{Where it started: SEO, content and websites.}
 \itemsStart
-  \item Ran SEO, backlink and content strategy for 5 brands, and built the Resourcing360 website from scratch.
+  \item Ran backlink and guest-posting strategy for \textbf{5 brands} (Ailaaj, Resourcing 360, Mountainise, CraftStonesCreations, Lucrative.ai) and wrote SEO content that lifted rankings and organic traffic.
+  \item Built the Resourcing360 website from scratch: pages, blog, on-page and off-page SEO. Optimised medicine pages on Ailaaj.com.
 \itemsEnd
 \entriesEnd
 
 %----------------------------------------------------------------- PROJECTS
 \section{Selected Projects}
-\begin{itemize}[leftmargin=0.15in,itemsep=1pt,topsep=2pt]\small
-  \item \textbf{Custom FSA Engine (Service Cloud):} custom object with record-type events, Visualforce intake forms, canvas-to-PDF rendering, Apex auto-attach, signature pad and technician approval.
-  \item \textbf{Litify Med Management \& PI Case Routing:} lifecycle tracking for personal-injury cases and a status-routing flow across Matter, Resolution, Expert and Med Management.
-  \item \textbf{Zoho Inventory $\rightarrow$ WooCommerce price sync:} WordPress plugin feature that syncs price-list rates to store prices by SKU, with scheduled runs and a manual sync.
-  \item \textbf{Lead de-duplication and marketing dashboards:} Apex service and batch job matching leads by phone; team-performance dashboards for a Professional Edition org.
-  \item \textbf{GHL $\rightarrow$ Salesforce pipeline:} GoHighLevel opportunities flowing into Salesforce via Zapier, plus a one-click forward-to-a-friend email.
-\end{itemize}
+\entriesStart
+
+\project{ERP to online store image sync}{Modeverse · US industrial equipment group · 2026}
+\itemsStart
+  \item Product pictures lived in Epicor ERP. Built it so the ERP sends a change notification to an Apex REST endpoint (OAuth client credentials), and Salesforce pulls the image into B2B Commerce product media and CMS.
+  \item Replaced a polling design, so there are \textbf{no scheduled jobs} calling the ERP. \textbf{37 automated tests}. The sync reads the file type from the bytes, because the ERP sometimes labels JPEGs as PNGs.
+\itemsEnd
+
+\project{Fixing a failing production email campaign}{Modeverse · Sales Cloud · 2026}
+\itemsStart
+  \item A scheduled outreach campaign dropped \textbf{300 sends in a single run}. Parallel batches were locking the same customer accounts.
+  \item Moved sending to a platform event handled one email at a time, with a guard against double sends. Runs have been clean since. Later cleared \textbf{2,750 duplicate follow-up tasks} and stopped new ones piling up.
+\itemsEnd
+
+\project{Org audit and custom CRM blueprint}{Modeverse · 2026}
+\itemsStart
+  \item Mapped a \textbf{7,534-component} production org (data model, automation, security, field usage) with read-only scripts that can be re-run, then wrote the requirements for a custom CRM to replace it.
+\itemsEnd
+
+\project{Sales enablement for a three-unit org}{Modeverse · 2026}
+\itemsStart
+  \item Added an auto-numbered Opportunity Number and backfilled it on \textbf{8,241 records}. Found the quoting colleague couldn't see the rep's opportunities at all and fixed the sharing.
+  \item Gave the rep a narrow owner-transfer permission (custom permission, validation rule, Apex tests) that leaves ERP-synced accounts locked. Added a pipeline-by-quarter report.
+\itemsEnd
+
+\project{Website quote configurator to Salesforce}{Modeverse · car-services company, Netherlands · 2026}
+\itemsStart
+  \item Quote requests used to arrive as plain emails. Each one now creates a Lead with \textbf{26 fields} (vehicle, service, price), goes to a sales queue, and sends the customer a Dutch acknowledgement. A honeypot keeps spam out. Live in production.
+\itemsEnd
+
+\project{B2B Commerce portal and Case automation}{Modeverse · 2026}
+\itemsStart
+  \item Portal and checkout features in LWC and Apex: sortable, filterable order and invoice lists, carrier options from custom metadata, and address checks on web orders.
+  \item Cases that reopen when a customer replies, queue-aware reply alerts, and 3- and 7-day inactivity escalations. A dashboard of \textbf{8 charts and 7 reports}, generated by script so changes are a re-run.
+\itemsEnd
+
+\project{Release register before a sandbox refresh}{Modeverse · 2026}
+\itemsStart
+  \item Took a full snapshot of the UAT sandbox (\textbf{5,383 components}) and compared it with production and the project repos, so \textbf{717} unreleased differences were recorded before the refresh wiped them.
+\itemsEnd
+
+\project{Service Cloud FSA engine}{Modeverse · 2026}
+\itemsStart
+  \item Custom FSA object with record-type events, Visualforce intake forms, canvas-to-PDF rendering, an Apex controller that attaches the PDF to the record, a signature pad, and a technician approval step.
+\itemsEnd
+
+\project{Smaller builds}{2022 -- 2026}
+\itemsStart
+  \item \textbf{Litify:} Med Management for personal-injury cases, and a status-routing flow across Matter, Resolution, Expert and Med Management.
+  \item \textbf{Lead de-duplication:} Apex service and batch job matching incoming leads by phone. \textbf{Dashboards} for a Professional Edition org.
+  \item \textbf{Zoho Inventory to WooCommerce:} price-list rates synced to store prices by SKU, as a feature in a WordPress plugin.
+  \item \textbf{GoHighLevel to Salesforce} through Zapier, and a one-click forward-to-a-friend email button.
+\itemsEnd
+\entriesEnd
 
 %----------------------------------------------------------------- SKILLS
 \section{Skills}
 \small
-\textbf{Salesforce:} Apex, LWC, Flow, Platform Events, Visualforce, B2B Commerce, Sales, Service \& Experience Cloud, Litify, sharing \& security, reports \& dashboards, Analytics Studio, Pardot (MCAE), SFMC \\
-\textbf{Engineering:} REST APIs \& OAuth, SF CLI / SFDX, Git \& GitHub, Python, PowerShell, SQL, HTML, CSS, JavaScript \\
-\textbf{Integrations \& tools:} Epicor ERP, WordPress, WooCommerce, Zoho, Zapier, GoHighLevel, HubSpot, Zoom, Slack, Jira, ClickUp
+\textbf{Salesforce:} Apex, LWC, Flow, Platform Events, Visualforce, B2B Commerce, Sales, Service and Experience Cloud, Litify, sharing and security, reports and dashboards, Analytics Studio, Pardot (MCAE), Marketing Cloud \\
+\textbf{Other CRMs and marketing tools:} GoHighLevel, HubSpot, Zoho, ActiveCampaign, ConvertKit, SendGrid, Apollo, Chili Piper, Zapier \\
+\textbf{Engineering:} REST APIs and OAuth, SF CLI / SFDX, Git and GitHub, Python, PowerShell, SQL, HTML, CSS, JavaScript \\
+\textbf{Systems integrated:} Epicor ERP, WordPress, WooCommerce, Zoom, Slack \quad \textbf{Work tools:} Jira, ClickUp, VS Code
 
 %----------------------------------------------------------------- EDUCATION
 \section{Education}
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
   \textbf{University of Central Punjab} · \small BS Computer Science Engineering & \small Fall 2022 -- Spring 2026 \\
-\end{tabular*}
+\end{tabular*} \\
+\small Coursework: data structures and algorithms, databases, AI, computer vision, networking, parallel and distributed computing.
 
 \end{document}
