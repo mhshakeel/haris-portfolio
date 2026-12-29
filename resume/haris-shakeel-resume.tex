@@ -1,0 +1,151 @@
+% Résumé of M. Haris Shakeel (two-page version)
+% Build: pdflatex haris-shakeel-resume.tex   (MiKTeX / TeX Live; packages install on first run)
+% Output is copied to ../MY_Resume.pdf for the website.
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+\pagestyle{empty}
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.15in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\vspace{-2pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule\vspace{-2pt}]
+
+% \role{title}{company}{dates}{one-line context}
+\newcommand{\role}[4]{%
+  \item[]\begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} \textit{\small · #2} & \textbf{\small #3} \\
+  \end{tabular*}%
+  \if\relax\detokenize{#4}\relax\else\\[-1pt]{\small\textit{#4}}\fi\vspace{-4pt}}
+% \project{name}{context and year}
+\newcommand{\project}[2]{\item[]\begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}\textbf{#1} & \small\textit{#2} \\\end{tabular*}\vspace{-5pt}}
+\newcommand{\itemsStart}{\begin{itemize}[leftmargin=0.15in,itemsep=1.5pt,topsep=3pt,label=\textbullet]\small}
+\newcommand{\itemsEnd}{\end{itemize}\vspace{1pt}}
+\newcommand{\entriesStart}{\begin{itemize}[leftmargin=0in,label={},itemsep=3pt]}
+\newcommand{\entriesEnd}{\end{itemize}}
+
+\begin{document}
+
+%----------------------------------------------------------------- HEADER
+\begin{center}
+  {\Huge \textbf{M. Haris Shakeel}} \\ \vspace{3pt}
+  \small Salesforce Developer · Administrator · Consultant \quad|\quad CRM \& Marketing Automation \\ \vspace{2pt}
+  \small Lahore, Pakistan · Remote, working US and European hours ~·~ (+92) 304 4370537 \\ \vspace{1pt}
+  \small \href{mailto:muhammadharishakeel@gmail.com}{muhammadharishakeel@gmail.com} ~·~
+  \href{https://linkedin.com/in/mharisshakeel}{linkedin.com/in/mharisshakeel} ~·~
+  \href{https://harisshakeel.netlify.app}{harisshakeel.netlify.app}
+\end{center}
+\vspace{-6pt}
+
+%----------------------------------------------------------------- SUMMARY
+\section{Summary}
+\small
+Salesforce professional with \textbf{nearly 5 years} in Salesforce and marketing automation: four years administering
+Salesforce and Pardot for agency clients, and since 2026 leading development and solution design for client orgs
+in the US and Europe. Hands-on across administration (security, sharing, automation, reporting), development
+(Apex, triggers, SOQL, LWC, integrations) and consulting (discovery, design, documentation). \textbf{18+ projects}
+for \textbf{10+ clients} across both roles, released through UAT and client sign-off. Also works with HubSpot,
+GoHighLevel and Zoho.
+
+%----------------------------------------------------------------- EXPERIENCE
+\section{Experience}
+\entriesStart
+
+\role{Senior Salesforce Engineer}{Modeverse Pro}{Jan 2026 -- Present}{Salesforce and CRM consultancy with clients in the US, the Netherlands and Germany}
+\itemsStart
+  \item Lead developer for \textbf{6 client Salesforce orgs}, from solution design to deployment (Sales Cloud, Service Cloud, B2B Commerce, Experience Cloud, Litify), including one org shared by \textbf{3 business units}.
+  \item Lead a two-person team; run discovery with client stakeholders up to CIO level, turn requests into designs, estimates and proposals, and own client communication.
+  \item Build in Apex (triggers, batch jobs, Platform Events, REST services), SOQL, LWC and Flow, written bulk-safe within governor limits, with Apex test classes.
+  \item Design security and sharing across business units: permission sets, custom permissions, sharing rules, public groups and validation rules that protect ERP-synced data.
+  \item Integrate Salesforce with Epicor ERP, websites, WordPress, WooCommerce and Zoho; support clients on GoHighLevel.
+  \item Brought all \textbf{11 Modeverse client projects} under one release process: build and test in UAT, client sign-off, CLI deployment, Git version control and a production change-request tracker.
+\itemsEnd
+
+\role{Marketing Automation Specialist (Salesforce Admin \& Pardot)}{Mountainise, Inc.}{Feb 2022 -- Dec 2025}{MarTech and CRM agency}
+\itemsStart
+  \item Delivered \textbf{7+ client projects}: email marketing and campaign programs, plus Salesforce administration, Flow and Apex builds, on orgs holding up to \textbf{3 million records}.
+  \item Administered client Salesforce orgs: users, profiles, permission sets, roles and sharing rules, page layouts, fields, objects and record types.
+  \item Automated sales and marketing processes with Flow, and wrote Apex and Visualforce where Flow fell short. Built a lifecycle-stage flow that stamps stage dates so reports show each lead's full journey.
+  \item Managed Pardot (MCAE) end to end: automation rules, Engagement Studio journeys, custom fields filled from email engagement and synced to Salesforce, and campaign and lead management.
+  \item Built CRM Analytics (Analytics Studio) recipes, datasets and interactive dashboards on executives' call data, including a time-zone correction in the recipe.
+  \item Moved client email marketing from Pardot to HubSpot and GoHighLevel, and built HTML email campaigns.
+\itemsEnd
+
+\role{Marketing Executive}{Lucrative.ai}{Mar 2021 -- Feb 2022}{SEO, content and backlink strategy for 5 brands; built the Resourcing360 website}
+\entriesEnd
+
+%----------------------------------------------------------------- PROJECTS
+\section{Selected Projects}
+\entriesStart
+
+\project{Epicor ERP to B2B Commerce image sync}{US industrial equipment group · 2026}
+\itemsStart
+  \item Event-driven design: the ERP posts a change notification to an Apex REST endpoint (OAuth client credentials), and Salesforce pulls the image into product media and CMS. Replaced a planned polling job, so no scheduled jobs call the ERP. \textbf{37 Apex tests}.
+\itemsEnd
+
+\project{Production email campaign fix}{Sales Cloud · 2026}
+\itemsStart
+  \item Diagnosed row-lock failures that dropped \textbf{300 sends in one run}; moved sending from parallel batches to a serial Platform Event flow with a duplicate guard. Failures stopped, and \textbf{2,750 duplicate follow-up tasks} were cleaned up.
+\itemsEnd
+
+\project{Sales enablement for a three-unit org}{2026}
+\itemsStart
+  \item Auto-numbered Opportunity Number backfilled on \textbf{8,241 records}; sharing fix giving the quoting team access to a rep's pipeline; scoped owner-transfer access (custom permission, validation rule, Apex tests) that keeps ERP-synced accounts locked.
+\itemsEnd
+
+\project{Org audit and CRM replacement blueprint}{2026}
+\itemsStart
+  \item Audited a \textbf{7,534-component} production org (data model, automation, security, field usage) with repeatable read-only scripts, and wrote the requirements specification for its replacement.
+\itemsEnd
+
+\project{Website configurator to Salesforce leads}{Car-services company, Netherlands · 2026}
+\itemsStart
+  \item Replaced emailed quote requests with Leads carrying \textbf{26 fields}, queue routing, a Dutch customer acknowledgement and spam protection.
+\itemsEnd
+
+\project{Pardot, Zoom and Salesforce webinar sync}{Mountainise client · 2022--2025}
+\itemsStart
+  \item Connected Pardot, Zoom Webinar and Salesforce campaigns so webinar attendance updated campaign member statuses automatically.
+\itemsEnd
+
+\project{More Salesforce work}{2026}
+\itemsStart
+  \item \textbf{Field Service Activity (FSA) engine} (Service Cloud): Visualforce intake forms, canvas-to-PDF attached by an Apex controller, signature pad and technician approval.
+  \item \textbf{B2B Commerce portal:} sortable order and invoice lists in LWC, carrier options from custom metadata, ship-to checks; Case reopen on customer reply with 3- and 7-day escalations; a dashboard of \textbf{8 charts and 7 reports}.
+  \item \textbf{Litify} Med Management and personal-injury routing; \textbf{lead de-duplication} (Apex service and batch job); \textbf{Zoho Inventory to WooCommerce} price sync.
+\itemsEnd
+\entriesEnd
+
+%----------------------------------------------------------------- SKILLS
+\section{Skills}
+\small
+\textbf{Administration:} users, profiles and permission sets, roles and sharing rules, validation rules, record types, Flow, reports and dashboards, Data Loader \\
+\textbf{Development:} Apex (triggers, batch, test classes), SOQL, LWC, Visualforce, Platform Events, REST APIs and OAuth, SF CLI / SFDX, Git \\
+\textbf{Clouds:} Sales Cloud, Service Cloud, Experience Cloud, B2B Commerce, Litify, Pardot (MCAE), CRM Analytics \\
+\textbf{Other CRMs and tools:} HubSpot, GoHighLevel, Zoho, Zapier, WordPress, WooCommerce, Jira, ClickUp \\
+\textbf{Languages:} Apex, JavaScript, SQL, Python, PowerShell, HTML, CSS
+
+%----------------------------------------------------------------- EDUCATION
+\section{Education}
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{University of Central Punjab} · \small BS Computer Science Engineering & \small Graduated 2026 \\
+\end{tabular*} \\
+\small Completed alongside full-time work. Coursework: data structures and algorithms, databases, AI, networking, parallel and distributed computing.
+
+\end{document}
