@@ -1,6 +1,6 @@
 # Haris Shakeel — portfolio
 
-Personal portfolio of M. Haris Shakeel, Salesforce developer and solution architect. Live at **https://harisshakeel.netlify.app** (Netlify deploys `main`; GitHub Pages also builds from `main`).
+Personal portfolio of M. Haris Shakeel, senior Salesforce engineer. Live at **https://harisshakeel.netlify.app** (Netlify deploys `main`; GitHub Pages also builds from `main`).
 
 ## What's here
 
