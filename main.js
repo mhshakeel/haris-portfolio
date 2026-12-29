@@ -90,14 +90,18 @@
       { id: "erp", label: "Epicor ERP", x: 0.90, y: 0.22, mx: 0.88, my: 0.12 },
       { id: "store", label: "B2B Store", x: 0.94, y: 0.56, mx: 0.92, my: 0.42 },
       { id: "web", label: "Website", x: 0.82, y: 0.82, mx: 0.80, my: 0.62 },
-      { id: "woo", label: "WooCommerce", x: 0.64, y: 0.88, mx: 0.20, my: 0.70 },
+      { id: "woo", label: "WooCommerce", x: 0.72, y: 0.95, mx: 0.20, my: 0.70 },
       { id: "zoom", label: "Zoom", x: 0.60, y: 0.20, mx: 0.30, my: 0.10 },
       { id: "pardot", label: "Pardot", x: 0.74, y: 0.10, mx: 0.62, my: 0.05 },
       { id: "wp", label: "WordPress", x: 0.98, y: 0.36, mx: 0.95, my: 0.25 },
-      { id: "zoho", label: "Zoho", x: 0.66, y: 0.70, mx: 0.40, my: 0.55 },
-      { id: "git", label: "GitHub", x: 0.58, y: 0.62, mx: 0.10, my: 0.40 },
+      { id: "zoho", label: "Zoho", x: 0.72, y: 0.76, mx: 0.40, my: 0.55 },
+      { id: "git", label: "GitHub", x: 0.60, y: 0.81, mx: 0.10, my: 0.40 },
+      { id: "ghl", label: "GoHighLevel", x: 0.95, y: 0.73, mx: 0.72, my: 0.80 },
+      { id: "hub", label: "HubSpot", x: 0.91, y: 0.07, mx: 0.15, my: 0.22 },
+      { id: "zap", label: "Zapier", x: 0.86, y: 0.61, mx: 0.48, my: 0.90 },
+      { id: "cra", label: "CRM Analytics", x: 0.57, y: 0.90, mx: 0.85, my: 0.92 },
     ];
-    const EDGES = [["sf","erp"],["sf","store"],["sf","web"],["sf","zoom"],["sf","pardot"],["sf","wp"],["sf","git"],["sf","zoho"],["erp","store"],["zoho","woo"],["pardot","zoom"],["web","woo"],["wp","web"]];
+    const EDGES = [["sf","erp"],["sf","store"],["sf","web"],["sf","zoom"],["sf","pardot"],["sf","wp"],["sf","git"],["sf","zoho"],["erp","store"],["zoho","woo"],["pardot","zoom"],["web","woo"],["wp","web"],["sf","ghl"],["sf","hub"],["pardot","hub"],["zap","ghl"],["sf","zap"],["sf","cra"]];
     const byId = Object.fromEntries(NODES.map((n) => [n.id, n]));
     let W = 0, H = 0, mobile = false, tick = 0;
     const mouse = { x: -9999, y: -9999 };
@@ -242,8 +246,9 @@
     const HOME = { name: "Lahore", lat: 31.55, lon: 74.35 };
     const PLACES = [
       { name: "United States", lat: 38.5, lon: -96 },
-      { name: "Netherlands", lat: 52.2, lon: 5.3, left: true, dy: -10 },
+      { name: "Netherlands", lat: 52.2, lon: 5.3, dy: -12 },
       { name: "Germany", lat: 51.0, lon: 10.4, dy: 12 },
+      { name: "United Kingdom", lat: 51.5, lon: -0.6, left: true, dy: 0 },
     ];
     let W = 0, H = 0, R = 0, cx = 0, cy = 0, dots = [];
     let lon0 = -40, lat0 = 22, vel = 0.12, dragging = false, lastX = 0;
